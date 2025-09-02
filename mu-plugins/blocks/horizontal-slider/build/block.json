@@ -1,0 +1,11 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 2,
+	"name": "wporg/horizontal-slider",
+	"version": "0.1.0-4511a08f4d4d39bf2359fe56d198d35d0a7924ac",
+	"title": "Horizontal Slider",
+	"category": "widgets",
+	"icon": "networking",
+	"description": "A block for use across the whole wp.org network.",
+	"textdomain": "horizontal-slider"
+}
